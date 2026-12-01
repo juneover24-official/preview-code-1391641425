@@ -1,7 +1,7 @@
 {
   "qq_number": "1391641425",
   "group_number": "545231069",
-  "updated_at": "2026-11-21T11:51:07+00:00",
+  "updated_at": "2026-12-01T11:08:35+00:00",
   "skins": [
     {
       "name": "瑥月の慵懒轻松熊 Q1391641425",
@@ -874,6 +874,12 @@
       "file": "熊兔甜品屋.bdi",
       "thumb": "熊兔甜品屋.bdi_py_26_light_thumb.png",
       "full": "熊兔甜品屋.bdi_py_26_light_thumb.png"
+    },
+    {
+      "name": "天使降临",
+      "file": "天使降临.bds",
+      "thumb": "天使降临.bds_py_26_light_thumb.png",
+      "full": "天使降临.bds_py_26_light_thumb.png"
     }
   ]
 }
