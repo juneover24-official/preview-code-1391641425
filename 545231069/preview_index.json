@@ -1,7 +1,7 @@
 {
   "qq_number": "1391641425",
   "group_number": "545231069",
-  "updated_at": "2026-12-12T12:40:31+00:00",
+  "updated_at": "2026-12-19T11:49:34+00:00",
   "skins": [
     {
       "name": "瑥月の慵懒轻松熊 Q1391641425",
@@ -905,6 +905,12 @@
       "thumb": "焦焦包.bds_py_26_light_thumb.png",
       "full": "焦焦包.bds_py_26_light_thumb.png",
       "file_id": "06c3c3927b177aeb2beeb6e1b71b5083"
+    },
+    {
+      "name": "绒绒小熊",
+      "file": "绒绒小熊.bds",
+      "thumb": "绒绒小熊.bds_py_26_light_thumb.png",
+      "full": "绒绒小熊.bds_py_26_light_thumb.png"
     }
   ]
 }
